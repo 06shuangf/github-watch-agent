@@ -1,0 +1,5 @@
+pygithub>=2.5
+python-dotenv>=1.0
+langchain>=1.4
+langchain-openai>=1.6
+pytest>=8.0
